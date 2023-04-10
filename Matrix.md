@@ -8,6 +8,14 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 * `Matrix(float[,] data)`
 > Generates matrix based on basic 2D array.
 # Methods
+* `BilinearForm(Vector vector1, Vector vector2)`
+> Returns float value of bilinear form, defined by matrix, with vector1 and vector2 as inputs.
+* `GetCofactor(int row, int col)`
+> For square matrix returns cofactor of element in specified row and column.
+* `Determinant()`
+> For square matrix returns it's determinant.
+* `Inverse()`
+> For square matrix with non zero determinant returns it's inverse.
 ## Static methods
 * `RotationX(float angle)`
 > Returns matrix witch represent a rotation in 3D around X axis at specified angle (in degrees). 
