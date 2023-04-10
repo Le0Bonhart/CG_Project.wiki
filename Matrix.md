@@ -43,9 +43,9 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 * `matrix1 / matrix2`
 > Equivalent to multiplication of matrix1 on inverse of matrix2.
 * `vector * matrix2`
-> Converts Vector to Matrix and returns matrix * matrix2
+> Converts vector to matrix and returns matrix * matrix2
 * `matrix1 * vector`
-> Converts Vector to Matrix and returns matrix1 * matrix
+> Converts vector to matrix and returns matrix1 * matrix
 ## Conversion
 * `(Matrix)vector`
 > explicit conversion from Vector to Matrix
