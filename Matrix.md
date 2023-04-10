@@ -16,4 +16,8 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 * `RotationZ(float angle)`
 > Returns matrix witch represent a rotation in 3D around Z axis at specified angle (in degrees). 
 * `Rotation(float x, float y, float z)`
-> Returns matrix witch represent a rotation in 3D around all axises equal to consecutive rotations around axis X at **x** degrees, axis Y at **y** degrees and axis Z at **z** degrees . 
+> Returns matrix witch represent a rotation in 3D around all axises equal to consecutive rotations around axis X at **x** degrees, axis Y at **y** degrees and axis Z at **z** degrees .
+* `GeneralRotation(int dim, int axisInd1, int axisInd2, float angle)`
+> Returns matrix witch represent a rotation in N dimensional space in the plane, determined by two axises, at specified angle (in degrees).
+* `Gram(params Vector[] vectors)`
+> Returns Gram matrix for a given array of vectors.
