@@ -29,3 +29,24 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 > Returns matrix witch represent a rotation in N dimensional space in the plane, determined by two axises, at specified angle (in degrees).
 * `Gram(params Vector[] vectors)`
 > Returns Gram matrix for a given array of vectors.
+# Operators
+* `matrix1 + matrix2`
+> Element-wise sum of matrices.
+* `matrix1 - matrix2`
+> Element-wise difference of matrices.
+* `matrix * scalar`
+> Element-wise matrix on scalar multiplication (commutative).
+* `matrix / scalar`
+> Element-wise matrix on scalar division.
+* `matrix1 * matrix2`
+> Standart matrix multiplication.
+* `matrix1 / matrix2`
+> Equivalent to multiplication of matrix1 on inverse of matrix2.
+* `vector * matrix2`
+> Converts Vector to Matrix and returns matrix * matrix2
+* `matrix1 * vector`
+> Converts Vector to Matrix and returns matrix1 * matrix
+## Conversion
+* `(Matrix)vector`
+> explicit conversion from Vector to Matrix
+
