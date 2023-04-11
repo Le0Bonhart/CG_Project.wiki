@@ -12,6 +12,6 @@ Point class inherits DataTable, implementing basic operations on points.
 > Since Point inherits DataTable, `this[i]` is the same as `this[i, 0]`
 # Operators
 * `point1 + point2`
-> Returns Point by element-wise addition (Viable operation for only for point of same dimension)
+> Returns Point by element-wise addition (Viable operation only for point of same dimension)
 * `point1 - point2`
-> Returns Point by element-wise substraction (Viable operation for only for point of same dimension)
+> Returns Point by element-wise substraction (Viable operation only for point of same dimension)
