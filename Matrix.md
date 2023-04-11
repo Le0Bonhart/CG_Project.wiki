@@ -35,9 +35,9 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 * `matrix1 - matrix2`
 > Element-wise difference of matrices.
 * `matrix * scalar`
-> Element-wise matrix on scalar multiplication (commutative).
+> Element-wise matrix on float type scalar multiplication (commutative).
 * `matrix / scalar`
-> Element-wise matrix on scalar division.
+> Element-wise matrix on float type scalar division.
 * `matrix1 * matrix2`
 > Standart matrix multiplication.
 * `matrix1 / matrix2`
