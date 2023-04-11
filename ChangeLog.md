@@ -1,0 +1,6 @@
+# DeadLine 14.04.23
+* Start of ChangeLog and Wiki
+* Changed GetElement and SetElement methods to indexators.
+* Replaced certain constructors to explicit convertion operators.
+* Added functions to generate N dimensional rotation matriсes.
+* Added Exception classes for specific exceptions. 
