@@ -12,9 +12,11 @@ Basic abstract class for 2D tables of float type data.
 * Setting a value:
  `table[0, 1] = x;`
 # Methods
-* `Transpose()`
+* `dynamic Transposed()`
+> Returns transposed version of DataTable derived type object, result type is equal to the type of current object.  
+* `void Transpose()`
 > Inplace transposing a table.
-* `IsTransposed()`
+* `bool IsTransposed()`
 > Returns true if table is transposed, false otherwise.
-*  `ToString()`
+*  `string ToString()`
 > Returns string representation of the table. (Cannot be overridden)
