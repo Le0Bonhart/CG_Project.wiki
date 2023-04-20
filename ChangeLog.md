@@ -1,4 +1,14 @@
-# DeadLine 14.04.23
+# 21.04.23
+* Wiki revisited. Added output type for methods @14.04.23
+* Added nested namespaces Math and Engine to CGProject
+* Added corresponding methods to operators. @14.04.23
+* Revisited Determinant ~14.04.23
+* Method for minor of matrix @14.04.23
+* Replaced public fields with properties ~14.04.23
+* Added Ray, Entity, Identifier, EntityDict classes
+
+
+# 14.04.23
 * Start of ChangeLog and Wiki
 * Changed GetElement and SetElement methods to indexators.
 * Replaced certain constructors with explicit convertion operators.
