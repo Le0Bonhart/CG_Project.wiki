@@ -2,7 +2,7 @@
 Class of dictionary with id's as keys and Entity as values
 
 # Constructors
-* `EntityDict()
+* `EntityDict()`
 > Creates empty EntityDict
 
 # Properties
