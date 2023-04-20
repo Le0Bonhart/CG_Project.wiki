@@ -8,18 +8,35 @@ Vector inherits Point and implements implements classic geometry operations with
 # Methods
 * `Length()`
 > Returns orthogonal length of vector.
+
+* `float ScalarProduct(Vector vector)`
+> Orthogonal scalar product.
+
+* `Vector VectorProduct(Vector vector)`
+> Orthogonal 3D vector product.
+
+## Static methods
+* `Vector Sum(Vector vector1, Vector vector2)`
+> Element-wise vector sum.
+
+* `Vector ScalarMult(Vector vector, float scalar)`
+> Element-wise vector on scalar multiplication.
+
+* Vector ConvFromMatrix(Matrix matrix)
+> Converting Matrix Nx1 into N dimensional Vector.
+
 # Operators
 * `vector1 + vector2`
-> Returns Vector by element-wise addition of vector1 and vector2.
+> `Sum(vector1, vector2)`
 * `vector1 - vector2`
-> Returns Vector by element-wise substraction of vector1 and vector2.
-* `vector * scalar`
-> Element-wise vector on float type scalar multiplication (commutative).
+> `Sum(vector1, ScalarMult(vector2, -1))`
+* `vector * scalar` or `scalar * vector`
+> `ScalarMult(vector, scalar)`
 * `vector / scalar`
-> Element-wise vector on float type scalar division.
+> `ScalarMult(vector, 1/scalar)`
 * `vector1 % vector2`
-> Orthogonal scalar product.
+> `ScalarProduct(vector1, vector2)`
 * `vector1 ^ vector2`
-> Vector product (For 3 dimensional vectors only)
+> `VectorProduct(vector1, vector2)`
 
 
