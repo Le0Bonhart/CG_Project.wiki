@@ -1,10 +1,10 @@
 # Overview
 Basic abstract class for 2D tables of float type data.
 # Properties
-* Rows 
-> Read only property which returns amount of rows in a table.
-* Cols 
-> Read only property which returns amount of columns in a table. 
+* Rows (Read only) 
+> Amount of rows in a table.
+* Cols (Read only)
+> Amount of columns in a table. 
 ## Indexator
 > Access to elements is implemented as indexator where first index is a row and second is a column. (Indexation starts from 0)
 * Getting a value from first row and second column of the table:
