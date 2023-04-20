@@ -10,6 +10,8 @@ Matrix class inherits abstract class DataTable, implements classic linear algebr
 # Methods
 * `BilinearForm(Vector vector1, Vector vector2)`
 > Returns float value of bilinear form, defined by matrix, with vector1 and vector2 as inputs.
+* `Matrix Minor(int row, int col)`
+> Returns Matrix constructed by deleting i row and j column from current Matrix. 
 * `GetCofactor(int row, int col)`
 > For square matrix returns cofactor of element in specified row and column.
 * `Determinant()`
