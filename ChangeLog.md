@@ -3,6 +3,7 @@
 * Added nested namespaces Math and Engine to CGProject
 * Added corresponding methods to operators. @14.04.23
 * Revisited Determinant ~14.04.23
+* Revisited 3D rotation methods
 * Method for minor of matrix @14.04.23
 * Replaced public fields with properties ~14.04.23
 * Added Ray, Entity, Identifier, EntityDict classes
