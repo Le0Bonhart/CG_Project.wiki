@@ -3,13 +3,18 @@ VectorSpace class contains info about basis and methods to operate with vectors 
 # Constructors
 * `VectorSpace(params Vector[] basis)`
 > Generates VectorSpace with specified vectors as basis.
-# Fields
-* `Vector[] _basis`
+# Properties
+* Basis (Read only)
 > Array of vectors that is considered as basis.
 # Methods
-* `ScalarProduct(Vector vector1, Vector vector2)`
-> Returns float value of scalar product in VectorSpace basis.
-* `Length(Vector vector)`
-> Returns float length of the vector in VectorSpace basis.
-* `AsVector(Point point)`
+* `float ScalarProduct(Vector vector1, Vector vector2)`
+> Returns scalar product in VectorSpace basis.
+
+* `Vector VectorProduct(Vector vector1, Vector vector2)`
+> Returns Vector product in VectorSpace basis.
+
+* `float Length(Vector vector)`
+> Returns length of the vector in VectorSpace basis.
+
+* `Vector AsVector(Point point)`
 > Returns vector that is corresponding to specified point in VectorSpace basis.
