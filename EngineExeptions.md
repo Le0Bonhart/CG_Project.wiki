@@ -1,5 +1,5 @@
 # Overview
-Namespace CG_Project contains exceptions, specific to other classes in the namespace.
+Namespace CGProject contains exceptions nested in EngineException class, specific to other classes in the namespace.
 * `OutOfTableException`
 > Generates exception and message "Indexes exceed data table dimensions" 
 * `DimensionException`
