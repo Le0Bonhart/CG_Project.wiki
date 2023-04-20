@@ -10,8 +10,11 @@ Point class inherits DataTable, implementing basic operations on points.
 ## Indexator
 * `this[i]`
 > Since Point inherits DataTable, `this[i]` is the same as `this[i, 0]`
+# Methods
+* `Point PointVectorSum(Point point, Vector vector)`
+> Element-wise addition.
 # Operators
-* `point1 + point2`
-> Returns Point by element-wise addition (Viable operation only for point of same dimension)
-* `point1 - point2`
-> Returns Point by element-wise substraction (Viable operation only for point of same dimension)
+* `point + vector`
+> `PointVectorSum(point, vector)`
+* `point - vector`
+> `PointVectorSum(point, -1 * vector)`
