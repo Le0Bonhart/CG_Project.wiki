@@ -1,5 +1,6 @@
 # 21.04.23
 * Wiki revisited. Added output type for methods @14.04.23
+* EngineException class @14.04.23
 * Added nested namespaces Math and Engine to CGProject
 * Added corresponding methods to operators. @14.04.23
 * Revisited Determinant ~14.04.23
