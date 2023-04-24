@@ -1,11 +1,11 @@
 # Overview
 Point class inherits DataTable, implementing basic operations on points.
-> Note: By default (without transposition) point coordinates is stored as column, so data-wise N dimensional Point is equivalent to Nx1 dimensional DataTable
+> Note: By default (without transposition) point coordinates are stored as a column, so data-wise N dimensional Point is equivalent to a DataTable with N by 1 dimensions.
 # Constructors
 * `Point(int N)`
-> Generates N dimensional point with every coordinate equal to zero.
+> Generates an N dimensional point where every coordinate equals zero.
 * `Point(params float[] data)`
-> Generates point with every coordinate equal to corresponding value of the array.
+> Generates a point where every coordinate is equal to the corresponding value of the array.
 # Properties
 ## Indexator
 * `this[i]`
