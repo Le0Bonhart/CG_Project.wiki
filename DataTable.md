@@ -6,7 +6,7 @@ Basic abstract class for 2D tables of float type data.
 * Cols (Read only)
 > Amount of columns in a table. 
 ## Indexator
-> Access to elements is implemented as an indexator where first index is a row and second is a column. (Indexation starts from 0)
+> Access to elements is implemented as an indexator where the first index is a row and the second is a column. (Indexation starts from 0)
 * Getting a value from first row and second column of the table:
  `float x = table[0, 1];`
 * Setting a value:
