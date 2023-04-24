@@ -6,7 +6,7 @@ Class for entities of any type
 
 # Constructors
 > `Entity(CoordinateSystem coordinateSystem)`
-> Generates entity in given coordinate system
+> Generates an entity in a given coordinate system
 
 # Properties
 * ID
@@ -16,21 +16,21 @@ Class for entities of any type
 > Entity CoordinateSystem
 
 ## Indexator
-Access to entity properties(parameters) can be done by indexator
+Access to entity properties(parameters) can be done by an indexator
 > `entity[EnumProps prop]`
 
 # Methods
 * `void PropAdd(EntityProps prop, int val)`
-> Adds entity property
+> Adds an entity property
 
 * `void PropRemove(EntityProps prop)`
-> Removes entity property
+> Removes an entity property
 
 * `int GetProp(EntityProps prop)`
-> Returns property value
+> Returns a property value
 
 * `void SetProp(EntityProps prop, int val)`
-> Sets property value
+> Sets a property value
 
 * `KeyCollection ExistingProps()`
-> Returns collection of existing properties
+> Returns a collection of existing properties
