@@ -1,5 +1,5 @@
 # Overview
-VectorSpace class contains info about basis and methods to operate with vectors and points as if they are in that basis.
+VectorSpace class contains info about basis and methods to operate with vectors and points that are in that basis.
 # Constructors
 * `VectorSpace(params Vector[] basis)`
 > Generates VectorSpace with specified vectors as basis.
@@ -14,7 +14,7 @@ VectorSpace class contains info about basis and methods to operate with vectors 
 > Returns Vector product in VectorSpace basis.
 
 * `float Length(Vector vector)`
-> Returns length of the vector in VectorSpace basis.
+> Returns the length of the vector in VectorSpace basis.
 
 * `Vector AsVector(Point point)`
-> Returns vector that is corresponding to specified point in VectorSpace basis.
+> Returns the vector that is correspondant to the specified point in VectorSpace basis.
