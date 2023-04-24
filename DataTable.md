@@ -6,7 +6,7 @@ Basic abstract class for 2D tables of float type data.
 * Cols (Read only)
 > Amount of columns in a table. 
 ## Indexator
-> Access to elements is implemented as indexator where first index is a row and second is a column. (Indexation starts from 0)
+> Access to elements is implemented as an indexator where first index is a row and second is a column. (Indexation starts from 0)
 * Getting a value from first row and second column of the table:
  `float x = table[0, 1];`
 * Setting a value:
@@ -15,8 +15,8 @@ Basic abstract class for 2D tables of float type data.
 * `dynamic Transposed()`
 > Returns transposed version of DataTable derived type object, result type is equal to the type of given object.  
 * `void Transpose()`
-> Inplace transposing a table.
+> Inplace transposition of a table.
 * `bool IsTransposed()`
-> Returns true if table is transposed, false otherwise.
+> Returns true if table is transposed, otherwise return false.
 *  `string ToString()`
 > Returns string representation of the table. (Cannot be overridden)
