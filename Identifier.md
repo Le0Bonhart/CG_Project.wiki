@@ -3,7 +3,7 @@ Class that generates unique ids for entities and stores all id/entity pairs
 
 # Constructors
 * `Identifier(Entity ent)`
-> Generates new Identifier object that contains unique id, and adds new pair id/entity to static dictionary
+> Generates a new Identifier object that contains unique id, and adds new pair of an id and an entity to static dictionary
 
 # Properties
 * ID
@@ -11,5 +11,5 @@ Class that generates unique ids for entities and stores all id/entity pairs
 
 # Methods
 * `Entity GetEntity(string key)`
-> Gets entity by its id
+> Gets the entity by its id
 
