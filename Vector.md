@@ -1,13 +1,13 @@
 # Overview
-Vector inherits Point and implements implements classic geometry operations with vectors.
+Vector inherits Point and implements classic geometry operations with vectors.
 # Constructors
 * `Vector(int dim)`
-> Generates N dimensional vector with every coordinate equal to zero.
+> Generates an N dimensional vector where every coordinate equals zero.
 * `Vector(params float[] data)`
-> Generates vector with every coordinate equal to corresponding value of the array.
+> Generates a vector where every coordinate equals the corresponding value of the array.
 # Methods
 * `Length()`
-> Returns orthogonal length of vector.
+> Returns the orthogonal length of vector.
 
 * `float ScalarProduct(Vector vector)`
 > Orthogonal scalar product.
@@ -20,10 +20,10 @@ Vector inherits Point and implements implements classic geometry operations with
 > Element-wise vector sum.
 
 * `Vector ScalarMult(Vector vector, float scalar)`
-> Element-wise vector on scalar multiplication.
+> Element-wise multiplication of a vector and a scalar.
 
 * Vector ConvFromMatrix(Matrix matrix)
-> Converting Matrix Nx1 into N dimensional Vector.
+> Converting Matrix with dimensions N by 1 into an N dimensional Vector.
 
 # Operators
 * `vector1 + vector2`
