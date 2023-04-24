@@ -2,57 +2,57 @@
 Matrix class inherits abstract class DataTable, implements classic linear algebra matrix operations.
 # Constructors
 * `Matrix(int rows, int cols)`
-> Generates zero matrix with specified size.
+> Generates a zero matrix with the specified size.
 *  `Matrix(int n)`
-> Generates identity matrix with n rows and n columns.
+> Generates an identity matrix with n rows and n columns.
 * `Matrix(float[,] data)`
-> Generates matrix based on basic 2D array.
+> Generates a matrix based on basic 2D array.
 # Methods
 
 * `float BilinearForm(Vector vector1, Vector vector2)`
-> Returns float value of bilinear form, defined by matrix, with vector1 and vector2 as inputs.
+> Returns a float value of bilinear form, defined by matrix, with vector1 and vector2 as inputs.
 
 * `Matrix Minor(int row, int col)`
-> Returns Matrix constructed by deleting i row and j column from current Matrix. 
+> Returns a matrix created by deleting the i row and the j column from the current matrix. 
 
 * `float GetCofactor(int row, int col)`
-> For square matrix returns cofactor of element in specified row and column.
+> For a square matrix returns the cofactor of an element in specified row and column.
 
 * `float Determinant()`
-> For square matrix returns it's determinant.
+> For a square matrix returns it's determinant.
 
 * `Matrix Inverse()`
-> For square matrix with non zero determinant returns it's inverse.
+> For a square matrix with non-zero determinant returns it's inverse.
 
 ## Static methods
 * `Matrix RotationX(float angle)`
-> Returns matrix witch represent a rotation in 3D around X axis at specified angle (in degrees). 
+> Returns a matrix which represents the rotation in 3D around X axis at a specified angle (in degrees). 
 
 * `Matrix RotationY(float angle)`
-> Returns matrix witch represent a rotation in 3D around Y axis at specified angle (in degrees). 
+> Returns a matrix which represents the rotation in 3D around Y axis at a specified angle (in degrees). 
 
 * `Matrix RotationZ(float angle)`
-> Returns matrix witch represent a rotation in 3D around Z axis at specified angle (in degrees). 
+> Returns a matrix which represents the rotation in 3D around Z axis at a specified angle (in degrees). 
 
 * `Matrix Rotation(float x, float y, float z)`
-> Returns matrix witch represent a rotation in 3D around all axises equal to consecutive rotations around axis X at **x** degrees, axis Y at **y** degrees and axis Z at **z** degrees.
+> Returns a matrix which represents the rotation in 3D around all axes equal to consecutive rotations around axis X at **x** degrees, axis Y at **y** degrees and axis Z at **z** degrees.
 
 * `Matrix GeneralRotation(int dim, int axisInd1, int axisInd2, float angle)`
-> Returns matrix witch represent a rotation in N dimensional space in the plane, determined by two axises (starting from zero), at specified angle (in degrees).
+> Returns a matrix which represents the rotation in N dimensional space in the plane, determined by two axes (starting from zero), at a specified angle (in degrees).
 
 * `Matrix Gram(params Vector[] vectors)`
-> Returns Gram matrix for a given array of vectors.
+> Returns a Gram matrix for a given array of vectors.
 
 * `Matrix Sum(Matrix matrix1, Matrix matrix2)`
 > Element-wise sum of matrices.
 
 * `Matrix ScalarMult(float scalar, Matrix matrix)`
-> Element-wise matrix on float type scalar multiplication
+> Element-wise multiplication of a matrix and a scalar of float type.
 
 * `Matrix MatrixMult(Matrix matrix1, Matrix matrix2)`
-> Standart matrix1 on matrix2 multiplication.
+> Standart matrix multiplication.
 
-* `Matrix ConvFromVectror(Vector vector)`
+* `Matrix ConvFromVector(Vector vector)`
 > Rewrites vector data to matrix with the same dimensions.
 
 # Operators
