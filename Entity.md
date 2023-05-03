@@ -10,8 +10,8 @@ Class for entities of any type
 > Generates an entity in a given coordinate system
 
 # Properties
-* ID
-> Entity id
+* Identifier
+> Entity identifier
 
 * CoordinateSystem
 > Entity CoordinateSystem
@@ -21,17 +21,14 @@ Access to entity properties(parameters) can be done by an indexator
 > `entity[EnumProps prop]`
 
 # Methods
-* `void PropAdd(EntityProps prop, int val)`
-> Adds an entity property
-
-* `void PropRemove(EntityProps prop)`
+* `void RemoveProp(EntityProps prop)`
 > Removes an entity property
 
 * `int GetProp(EntityProps prop)`
 > Returns a property value
 
-* `void SetProp(EntityProps prop, int val)`
-> Sets a property value
+* `void SetProp(EntityProps prop, object val)`
+> Sets a property value(Can be used to add new property)
 
 * `KeyCollection ExistingProps()`
 > Returns a collection of existing properties
