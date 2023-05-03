@@ -2,8 +2,9 @@
 * EngineExceptions: new property related exceptions
 * Entity properties change
 * Removed Identifier's static dictionary
+* EntityDict renamed to EntityList, changed key type in methods
 * 
-* 
+
 # 21.04.23
 * Wiki revisited. Added output type for methods @14.04.23
 * EngineException class @14.04.23
