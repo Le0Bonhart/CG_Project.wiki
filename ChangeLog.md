@@ -1,6 +1,6 @@
 # 05.05.23
 * EngineExceptions: new property related exceptions
-* Entity methods change
+* Entity properties change
 * 
 * 
 # 21.04.23
