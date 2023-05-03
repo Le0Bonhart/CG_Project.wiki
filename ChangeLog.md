@@ -1,6 +1,7 @@
 # 05.05.23
 * EngineExceptions: new property related exceptions
 * Entity properties change
+* Removed Identifier's static dictionary
 * 
 * 
 # 21.04.23
