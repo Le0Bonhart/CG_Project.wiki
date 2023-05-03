@@ -1,6 +1,7 @@
 # Overview
 Class for entities of any type
 
+# Entity properties
 *  `enum EntityProps`
 > Enum containing various types of entity parameters
 
