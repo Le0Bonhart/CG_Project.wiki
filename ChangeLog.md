@@ -1,3 +1,8 @@
+# 05.05.23
+* EngineExceptions: new property related exceptions
+* 
+* 
+* 
 # 21.04.23
 * Wiki revisited. Added output type for methods @14.04.23
 * EngineException class @14.04.23
