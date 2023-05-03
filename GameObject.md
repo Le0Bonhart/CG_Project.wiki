@@ -1,5 +1,5 @@
 # Overview
-Class for in-game objects.
+Class for in-game objects, inherits Entity
 
 # Constructors
 * `GameObject(Game game, Point position, Vector direction)`
