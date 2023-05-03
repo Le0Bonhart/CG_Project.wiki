@@ -5,4 +5,8 @@ Namespace CGProject contains exceptions nested in EngineException class, specifi
 * `DimensionException`
 > Generates exception and a message "Operation invalid with current operand dimensions" 
 * `EmptyBasisException`
-> Generates exception and a message "Basis can not be empty" 
+> Generates exception and a message "Basis can not be empty"
+* `PropertyTypeException`
+> Generates exception and a message "Trying to assign value of incorrect type to Entity property" 
+* `NonExistantPropertyException`
+> Generates exception and a message "Trying to operate on property that doesn't exist" 
