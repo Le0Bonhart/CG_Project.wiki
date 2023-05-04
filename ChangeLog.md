@@ -3,7 +3,7 @@
 * Entity properties change
 * Removed Identifier's static dictionary
 * EntityDict renamed to EntityList, changed key type in methods
-* 
+* Added Game, GameObject, GameCamera classes
 
 # 21.04.23
 * Wiki revisited. Added output type for methods @14.04.23
