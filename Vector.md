@@ -22,7 +22,7 @@ Vector inherits Point and implements classic geometry operations with vectors.
 * `Vector ScalarMult(Vector vector, float scalar)`
 > Element-wise multiplication of a vector and a scalar.
 
-* Vector ConvFromMatrix(Matrix matrix)
+*`Vector ConvFromMatrix(Matrix matrix)`
 > Converting Matrix with dimensions N by 1 into an N dimensional Vector.
 
 # Operators
