@@ -4,7 +4,9 @@ Basic abstract class for 2D tables of float type data.
 * Rows (Read only) 
 > Amount of rows in a table.
 * Cols (Read only)
-> Amount of columns in a table. 
+> Amount of columns in a table.
+* Size (Read only)
+> Total amount of elements
 ## Indexator
 > Access to elements is implemented as an indexator where the first index is a row and the second is a column. (Indexation starts from 0)
 * Getting a value from first row and second column of the table:
