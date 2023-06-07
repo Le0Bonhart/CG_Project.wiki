@@ -1,3 +1,7 @@
+# 07.06.2023
+* Size property for DataTable
+* Removed Entity properties
+* REmoved property exceptions
 # 05.05.23
 * EngineExceptions: new property related exceptions
 * Entity properties change
